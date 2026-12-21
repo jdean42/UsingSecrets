@@ -1,50 +1,252 @@
-<section>
+<!DOCTYPE html>
+<html lang="en-GB">
 
-    <h2>Explore the Demonstrations</h2>
+<head>
 
-    <div class="cards">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <article class="card">
+<title>Keys and Secrets Management Explained | Visual Presentations for Everyone</title>
 
-            <h3>Secrets Vault Management Walkthrough</h3>
+<meta name="description" content="A set of slides and presentations demonstrating Key and Secrets Management to a non-technical audience. Learn how applications use keys, API credentials, passwords and secrets vaults through simple visual demonstrations.">
 
-            <p>
-                A step-by-step walkthrough explaining how
-                application secrets are managed, how credentials
-                are protected and how applications interact
-                with a centralised secrets vault.
-            </p>
+<meta name="keywords" content="Key and Secrets Management, Keys and Secrets, Secrets Management Explained, Application Secrets, Secrets Vault, API Keys, Credential Management, Cyber Security, Application Security, Vault Management, Non Technical Secrets Management, Secrets Management Presentation, Keys and Secrets Presentation">
 
-            <a class="button"
-               href="./secrets_vault_management_walkthrough_revised.pptx"
-               target="_blank"
-               rel="noopener noreferrer">
-               Open Secrets Vault Management Presentation
-            </a>
+<meta name="author" content="Keys and Secrets Management">
 
-        </article>
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<meta name="googlebot" content="index, follow">
+
+<meta name="bingbot" content="index, follow">
+
+<meta name="theme-color" content="#10243a">
+
+<!-- Open Graph / Social Sharing -->
+
+<meta property="og:type" content="website">
+
+<meta property="og:title" content="Keys and Secrets Management Explained">
+
+<meta property="og:description" content="A set of slides and presentations to demonstrate Key and Secrets Management to a non-technical audience.">
+
+<meta property="og:image" content="howappsusekeys.png">
+
+<meta property="og:site_name" content="Keys and Secrets Management">
+
+<!-- Twitter / X -->
+
+<meta name="twitter:card" content="summary_large_image">
+
+<meta name="twitter:title" content="Keys and Secrets Management Explained">
+
+<meta name="twitter:description" content="Visual presentations explaining how applications use keys, secrets and secure vaults.">
+
+<meta name="twitter:image" content="howappsusekeys.png">
 
 
-        <article class="card">
+<style>
 
-            <h3>Understanding Vaults Through Animation</h3>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
 
-            <p>
-                A simplified visual example demonstrating
-                how applications request secrets, retrieve
-                credentials and use them to securely access
-                other services.
-            </p>
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f3f6fa;
+    color: #26374a;
+    line-height: 1.7;
+}
 
-            <a class="button"
-               href="./vault_animation_slides.pptx"
-               target="_blank"
-               rel="noopener noreferrer">
-               Open Vault Animation Presentation
-            </a>
+/* HEADER */
 
-        </article>
+header {
+    background: linear-gradient(135deg, #10243a, #174b70);
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
 
-    </div>
+header h1 {
+    font-size: 42px;
+    margin-bottom: 18px;
+    font-weight: 700;
+}
 
-</section>
+header p {
+    font-size: 19px;
+    max-width: 850px;
+    margin: auto;
+    color: #d9e8f5;
+}
+
+/* MAIN CONTENT */
+
+.container {
+    max-width: 1150px;
+    margin: 45px auto;
+    padding: 0 25px;
+}
+
+/* INTRODUCTION */
+
+.intro {
+    background: white;
+    padding: 38px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    margin-bottom: 45px;
+}
+
+h2 {
+    color: #174b70;
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+
+.intro p {
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+/* PRESENTATION CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    border: 1px solid #e5eaf0;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+}
+
+/* THUMBNAIL IMAGES */
+
+.thumbnail {
+    display: block;
+    width: 100%;
+    height: 260px;
+    overflow: hidden;
+    background: #e8eef5;
+}
+
+.thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.thumbnail:hover img {
+    transform: scale(1.04);
+}
+
+/* CARD CONTENT */
+
+.card-content {
+    padding: 28px;
+}
+
+.card h3 {
+    color: #174b70;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-size: 15px;
+    margin-bottom: 24px;
+    color: #526274;
+}
+
+/* BUTTONS */
+
+.button {
+    display: inline-block;
+    background: #087e9b;
+    color: white;
+    padding: 13px 22px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.2s ease;
+}
+
+.button:hover {
+    background: #075d73;
+}
+
+/* TOPICS SECTION */
+
+.topics {
+    background: #e5eef6;
+    padding: 35px;
+    border-radius: 14px;
+    margin-top: 50px;
+}
+
+.topics ul {
+    padding-left: 25px;
+}
+
+.topics li {
+    margin-bottom: 9px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #10243a;
+    color: #cbd8e5;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 65px;
+    font-size: 14px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 750px) {
+
+    header {
+        padding: 55px 20px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    header p {
+        font-size: 16px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .thumbnail {
+        height: 220px;
+    }
+
+    .intro {
+        padding: 25px;
+    }
+
+}
+
+</style
