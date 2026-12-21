@@ -1,226 +1,50 @@
-<!DOCTYPE html>
-<html lang="en-GB">
+<section>
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <h2>Explore the Demonstrations</h2>
 
-    <title>Application Secrets Management | Keys, Secrets & Vaults Explained</title>
+    <div class="cards">
 
-    <meta name="description" content="Discover how applications securely use API keys, credentials and secrets vaults. Explore visual walkthroughs explaining application secrets management, secure authentication and credential protection.">
+        <article class="card">
 
-    <meta name="keywords" content="application secrets management, secrets vault, API keys, application credentials, secure secrets management, Azure Key Vault, HashiCorp Vault, cybersecurity, application authentication, secrets management walkthrough">
+            <h3>Secrets Vault Management Walkthrough</h3>
 
-    <meta name="author" content="Application Secrets Management">
+            <p>
+                A step-by-step walkthrough explaining how
+                application secrets are managed, how credentials
+                are protected and how applications interact
+                with a centralised secrets vault.
+            </p>
 
-    <meta name="robots" content="index, follow, max-image-preview:large">
+            <a class="button"
+               href="./secrets_vault_management_walkthrough_revised.pptx"
+               target="_blank"
+               rel="noopener noreferrer">
+               Open Secrets Vault Management Presentation
+            </a>
 
-    <meta name="theme-color" content="#10243a">
-
-    <!-- Open Graph metadata for social sharing -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Application Secrets Management | Keys, Secrets & Vaults">
-    <meta property="og:description" content="Learn how applications securely retrieve and use keys, credentials and secrets from a secrets vault. Explore our visual demonstrations.">
-    <meta property="og:site_name" content="Application Secrets Management">
-
-    <!-- Twitter / X sharing metadata -->
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Application Secrets Management">
-    <meta name="twitter:description" content="Visual explanations of application keys, secrets and secure vault management.">
-
-    <style>
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            font-family: "Segoe UI", Arial, sans-serif;
-            background: #f3f6fa;
-            color: #25364a;
-            line-height: 1.7;
-        }
-
-        header {
-            background: linear-gradient(135deg, #10243a, #174b70);
-            color: white;
-            padding: 65px 20px;
-            text-align: center;
-        }
-
-        header h1 {
-            font-size: 38px;
-            margin-bottom: 15px;
-        }
-
-        header p {
-            font-size: 18px;
-            max-width: 750px;
-            margin: auto;
-            color: #d8e7f5;
-        }
-
-        .container {
-            max-width: 1050px;
-            margin: 40px auto;
-            padding: 0 20px;
-        }
-
-        .intro {
-            background: white;
-            padding: 35px;
-            border-radius: 12px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-            margin-bottom: 35px;
-        }
-
-        h2 {
-            color: #174b70;
-            margin-bottom: 15px;
-            font-size: 25px;
-        }
-
-        .intro p {
-            margin-bottom: 15px;
-        }
-
-        .cards {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 25px;
-        }
-
-        .card {
-            background: white;
-            padding: 30px;
-            border-radius: 12px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
-            border-top: 4px solid #2486b9;
-            transition: transform 0.2s ease;
-        }
-
-        .card:hover {
-            transform: translateY(-4px);
-        }
-
-        .card h3 {
-            color: #174b70;
-            font-size: 21px;
-            margin-bottom: 12px;
-        }
-
-        .card p {
-            margin-bottom: 22px;
-            font-size: 15px;
-        }
-
-        .button {
-            display: inline-block;
-            background: #176b9b;
-            color: white;
-            padding: 12px 20px;
-            border-radius: 6px;
-            text-decoration: none;
-            font-weight: 600;
-        }
-
-        .button:hover {
-            background: #104d70;
-        }
-
-        .topics {
-            background: #e5eef6;
-            padding: 30px;
-            border-radius: 12px;
-            margin-top: 35px;
-        }
-
-        .topics ul {
-            padding-left: 22px;
-        }
-
-        .topics li {
-            margin-bottom: 8px;
-        }
-
-        footer {
-            background: #10243a;
-            color: #cbd8e5;
-            text-align: center;
-            padding: 25px;
-            margin-top: 50px;
-            font-size: 14px;
-        }
-
-        @media (max-width: 600px) {
-            header h1 {
-                font-size: 28px;
-            }
-
-            header p {
-                font-size: 16px;
-            }
-
-            .intro {
-                padding: 25px;
-            }
-        }
-    </style>
-</head>
-
-<body>
-
-<header>
-    <h1>Application Secrets Management</h1>
-
-    <p>
-        Understanding how applications securely access,
-        manage and use keys, credentials and secrets
-        through a centralised secrets vault.
-    </p>
-</header>
-
-<main class="container">
-
-    <section class="intro">
-
-        <h2>Understanding Application Keys and Secrets</h2>
-
-        <p>
-            Modern applications rely on credentials, API keys,
-            certificates and other sensitive information to
-            communicate securely with databases, services and
-            external systems.
-        </p>
-
-        <p>
-            Storing these credentials directly inside application
-            code or configuration files introduces security risks.
-            Secrets management provides a more secure approach by
-            storing sensitive information in a dedicated vault.
-        </p>
-
-        <p>
-            This site provides visual demonstrations and walkthroughs
-            explaining how applications retrieve and use secrets,
-            how vaults manage sensitive credentials, and how secure
-            application authentication works.
-        </p>
-
-    </section>
+        </article>
 
 
-    <section>
+        <article class="card">
 
-        <h2>Explore the Demonstrations</h2>
+            <h3>Understanding Vaults Through Animation</h3>
 
-        <div class="cards">
+            <p>
+                A simplified visual example demonstrating
+                how applications request secrets, retrieve
+                credentials and use them to securely access
+                other services.
+            </p>
 
-            <article class="card">
+            <a class="button"
+               href="./vault_animation_slides.pptx"
+               target="_blank"
+               rel="noopener noreferrer">
+               Open Vault Animation Presentation
+            </a>
 
-                <h3>Secrets Vault Management Walkthrough</h3>
+        </article>
 
-                <p>
-                    A step-by-step walkthrough explaining how
-                    application secrets
+    </div>
+
+</section>
